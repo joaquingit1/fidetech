@@ -1,0 +1,38 @@
+# Secrets — NEVER commit
+.db_password.secret
+.secrets.local
+.env
+.env.local
+.env*.local
+dashboard/.env.local
+dashboard/.env*.local
+
+# Node
+node_modules/
+*.log
+npm-debug.log*
+
+# Next.js
+dashboard/.next/
+dashboard/out/
+dashboard/.vercel/
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+*.tsbuildinfo
+
+# Misc
+*.orig

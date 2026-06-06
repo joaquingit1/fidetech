@@ -1,0 +1,22 @@
+{
+  "name": "fidetech",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WhatsApp concierge for NGO volunteers (Techo Argentina). Runs on Supabase Edge Functions + Kapso.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "deploy:webhook": "supabase functions deploy whatsapp-webhook --no-verify-jwt",
+    "deploy:reminders": "supabase functions deploy send-reminders --no-verify-jwt",
+    "deploy:recommender": "supabase functions deploy recommend-obras --no-verify-jwt",
+    "deploy:notion": "supabase functions deploy notion-sync --no-verify-jwt",
+    "deploy:demo": "supabase functions deploy demo-control --no-verify-jwt",
+    "deploy:all": "npm run deploy:webhook && npm run deploy:reminders && npm run deploy:recommender && npm run deploy:notion && npm run deploy:demo",
+    "db:push": "supabase db push",
+    "db:reset": "supabase db reset"
+  },
+  "devDependencies": {
+    "@kapso/cli": "^0.16.0"
+  }
+}
